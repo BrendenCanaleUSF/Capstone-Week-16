@@ -1,7 +1,7 @@
 # Spokewell Bike Repair Support Agent
 
 <!-- Replace VIDEO_ID with your public YouTube demo video ID once uploaded. -->
-[![Demo video](https://img.youtube.com/vi/VIDEO_ID/0.jpg)](https://www.youtube.com/watch?v=VIDEO_ID)
+[![Demo video](https://img.youtube.com/vi/BCpvcM1WzkY/0.jpg)](https://www.youtube.com/watch?v=BCpvcM1WzkY)
 
 ## What it does
 
